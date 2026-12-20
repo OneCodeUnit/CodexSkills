@@ -1,0 +1,14 @@
+interface:
+  display_name: Project Review
+  short_description: Ревью проекта и тестов с планом исправлений
+  default_prompt: Используй $project-review для ревью всего проекта и составь CODE_REVIEW.md
+    на русском языке.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: false
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
